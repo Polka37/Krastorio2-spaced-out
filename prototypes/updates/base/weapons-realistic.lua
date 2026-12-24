@@ -390,6 +390,7 @@ data.raw.ammo["firearm-magazine"].ammo_type = {
 						{
 							type = "create-explosion",
 							entity_name = "explosion-gunshot",
+							only_when_visible = true,
 						},
 					},
 				},
@@ -440,6 +441,7 @@ data.raw.ammo["piercing-rounds-magazine"].ammo_type = {
 						{
 							type = "create-explosion",
 							entity_name = "explosion-gunshot",
+							only_when_visible = true,
 						},
 					},
 				},
@@ -474,6 +476,7 @@ data:extend({
 					{
 						type = "create-entity",
 						entity_name = "explosion-hit",
+						only_when_visible = true,
 					},
 					{
 						type = "damage",
@@ -515,6 +518,7 @@ data:extend({
 					{
 						type = "create-entity",
 						entity_name = "kr-explosion-hit-p",
+						only_when_visible = true,
 					},
 					{
 						type = "damage",
@@ -588,6 +592,7 @@ data:extend({
 								{
 									type = "create-explosion",
 									entity_name = "explosion-gunshot",
+									only_when_visible = true,
 								},
 							},
 						},
@@ -616,6 +621,7 @@ data:extend({
 					{
 						type = "create-entity",
 						entity_name = "explosion-hit",
+						only_when_visible = true,
 					},
 					{
 						type = "damage",
@@ -685,6 +691,7 @@ data:extend({
 								{
 									type = "create-explosion",
 									entity_name = "explosion-gunshot",
+									only_when_visible = true,
 								},
 							},
 						},
@@ -713,6 +720,7 @@ data:extend({
 					{
 						type = "create-entity",
 						entity_name = "kr-explosion-hit-p",
+						only_when_visible = true,
 					},
 					{
 						type = "damage",
@@ -780,6 +788,7 @@ data:extend({
 								{
 									type = "create-explosion",
 									entity_name = "explosion-gunshot",
+									only_when_visible = true,
 								},
 							},
 						},
@@ -808,6 +817,7 @@ data:extend({
 					{
 						type = "create-entity",
 						entity_name = "kr-explosion-hit-u",
+						only_when_visible = true,
 					},
 					{
 						type = "damage",
@@ -883,6 +893,7 @@ data:extend({
 								{
 									type = "create-explosion",
 									entity_name = "explosion-gunshot",
+									only_when_visible = true,
 								},
 							},
 						},
@@ -911,6 +922,7 @@ data:extend({
 					{
 						type = "create-entity",
 						entity_name = "kr-explosion-hit-i",
+						only_when_visible = true,
 					},
 					{
 						type = "damage",
